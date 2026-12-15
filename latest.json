@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "notes": "Conectarte a otro equipo abre solo la sesión, y el panel muestra la versión de cada equipo.\n\nPara quien da ayuda\n\n• \"Conectar\" abre una ventana con la sesión y nada más: se conecta enseguida, sin preguntarte \"¿Conectar con el equipo…?\", y \"Cerrar\" cierra la ventana en vez de llevarte a la web. Si te llega un enlace para conectarte por chat o por correo, Polar te sigue preguntando antes.\n• En el panel, la columna \"Versión\" muestra la versión de Polar de cada equipo y se actualiza cada vez que el equipo se conecta. Los que dicen \"0.2.2 o anterior\" no se actualizan solos: instalales la nueva a mano una vez.",
-  "pub_date": "2026-12-15T12:36:55Z",
+  "version": "0.2.4",
+  "notes": "\"Actualizar y reiniciar\" termina de instalar la versión nueva aunque Polar esté abierto.\n\nPara todos\n\n• Desde la 0.2.2, la actualización se cortaba si Polar estaba abierto y quedaba en \"Reiniciando Polar…\". Ahora el instalador cierra Polar, instala la versión nueva y la vuelve a abrir sola. La 0.2.2 y la 0.2.3 se pasan solas a esta.",
+  "pub_date": "2026-12-15T12:58:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S090SVJMZzA1cDFkZkcyYnArTHFyODJEcVhlNW0zL3prMkhOeXJpM2lLWDNROWZGN0FMVnpvVFJaa3NrN3FWSXhWUSsyTnh4ZEVCVldnZlJPVzFheWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM4MjE0CWZpbGU6UG9sYXJfMC4yLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4zCnJ3ZTF3ZU8rR2lQUTdtV3JjRytWL1YvZ2MvQWdWQWVYczNlWEIwY1o0SjN4NksrSGFEaXdmMlBEN2Y5TFhkcnd5dlk3WUhlbzR6cGpRbnJzbFhEbER3PT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.3/Polar_0.2.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S05Fb3FOQi9DaE9MYVpKM0N6aFFjRnBuR01ka2YzcEsrcXBOSEZoc1Nnb2tFN21lVTFaRlk2U2lzV1d2bGZwckxFSlIwZW52NUd4ZHpybDBKc01TbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM5NDkwCWZpbGU6UG9sYXJfMC4yLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi40Cmp2RlhSTXVnVm9MR3ZVS29ENzB6Tkxmb2JtSnE0UVVVei8xQWtCVlVnSUxPUnp5NS92eWRLclpubDY4WkRueHF0ajBCSkl0NVFPeDFQVktodDVISUNnPT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.4/Polar_0.2.4_x64-setup.exe"
     }
   }
 }
