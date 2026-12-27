@@ -1,11 +1,47 @@
 {
-  "version": "0.2.11",
-  "notes": "La imagen es más fluida, se conecta mejor desde otra red, y llegan el explorador de archivos y el enlace de soporte.\n\nPara todos\n\n• La imagen es más fluida. Hasta 60 cuadros por segundo, y lo que hacés se ve antes. Con Internet lento, la imagen baja de tamaño y sigue moviéndose en vez de trabarse, y se vuelve nítida apenas la pantalla queda quieta. También se fueron las franjas rotas que podían aparecer al empezar.\n• Explorador de archivos. Un botón nuevo en la barra muestra las carpetas del otro equipo al lado de las tuyas: copiás en los dos sentidos, creás carpetas, cambiás nombres y borrás. En el equipo al que te conectás se ve qué se está copiando o borrando.\n• Conexión directa entre redes distintas. Tu equipo le ofrece al otro también su dirección de Internet. Cuando las dos redes lo permiten, la imagen va directo de una PC a la otra, sin pasar por el servidor de Polar, y responde más rápido. Si no se puede, sigue conectando por el servidor, como hasta ahora.\n• Cerrar la ventana con la X termina la sesión. El otro equipo se entera en el momento. Antes quedaba esperando y lo contaba como una conexión perdida.\n\nPara técnicos y administradores\n\n• Enlace de soporte. En \"Enlaces\" creás un enlace y se lo mandás a quien necesita ayuda: baja Polar, le avisa que está y te aparece \"Conectar\", sin que dicte ningún número. Sirve una sola vez, y nadie entra sin que esa persona acepte.\n• Si se conecta un monitor en plena sesión, lo ves sin volver a conectarte.\n• Mirar y copiar en el explorador pide el permiso \"Ver y pasar archivos\". Crear, cambiar nombres, borrar y reemplazar piden además el de control.\n• Mandar más de 8 archivos juntos ya no pierde los que pasaban de 8.\n• Alcanza con actualizar el equipo al que te conectás para que tenga la imagen nueva, el explorador y la conexión directa. Los equipos con versiones anteriores siguen funcionando igual.\n• Si la sesión se corta porque nadie usó el mouse ni el teclado, ahora lo dice así, y dónde se cambia. Antes decía que el equipo no había respondido.",
-  "pub_date": "2026-12-27T01:30:12Z",
+  "version": "0.2.12",
+  "notes": "Polar llega a Linux, a Android y al televisor, y suma una consola del otro equipo.\n\nPara todos\n\n• Polar para Linux. Se instala en Ubuntu 22.04 o más nuevo y en Debian 12 o más nuevo. Sirve para conectarte a otros equipos y para que se conecten al tuyo, igual que en Windows.\n• Polar para Android. Conectate a tus equipos desde el teléfono o la tablet. También sirve al revés: desde una computadora podés ver y manejar un teléfono, siempre que quien lo tiene lo acepte.\n• En el televisor. La misma app anda en Android TV y Google TV, y se maneja con el control remoto.\n• Una sola página para bajar Polar. En Descargas elegís el sistema y te dice cómo se instala.\n• Un solo código de licencia para todos los sistemas.\n\nPara técnicos y administradores\n\n• Consola del otro equipo. Un botón nuevo en la barra abre una consola al lado de la pantalla: PowerShell en Windows, la del sistema en Linux. Corre con la cuenta de quien está usando el equipo, y esa persona ve que está abierta y la puede cerrar. Al aceptar, el permiso viene prendido, como los demás.\n• El panel recuerda tu sesión por 30 días, como la web.\n• Para la consola hace falta la 0.2.12 en los dos equipos. Lo demás sigue funcionando con versiones anteriores.",
+  "pub_date": "2026-12-27T14:54:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S01JMFVXclpVNGZTeVZOZkJVN3NtSHYyMFY2OG1MTmViYVZEcVlGb1hoMDJtak0xSnZ5UlN0N21kWGtndTVzT242dEkxaEMrdHlXaFdCVGZIRGRuQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzM1MDExCWZpbGU6UG9sYXJfMC4yLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTEKeUM5RHVPaE5GTHBvL2tqVUlXQzhyWnNteHhSdFBBd083WEt1blJQd2FmRDNSVEgvRnduTTRHQkxTaFlKSFduVVlmYlFOaGVlSlZHTXlnR2JwbjNLQlE9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.11/Polar_0.2.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JRODVFNlpZNmN5a1Bwc0RiTXAzWFh6ZHJtdzNuZXN0Y2szNzlVLzV6RWJBeWNWRnNBS3NKSDlVOWNCamdVSHdiQ0ZLa2JDcy9NZDQyNlJBVkgyMWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzMjk2CWZpbGU6UG9sYXJfMC4yLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTIKSnM2am1mRXlwTVpTKzdHZkFkQk1PY296cG1IbmRZdkJxbkk5bDlOL0x2bkMxL1lQMFlNeE9lRVkrMklLY3grYzFweXZQcWdxM2FSc09zL3UrejRrQ0E9PQo=",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_x64-setup.exe"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JzMEVqelNlRkN1WExlQVkyR2c0c2NZTGRsemhHbXFtMXE4bVB4MzVyZ1I3UEh4Y1FwbkI1djAwRFNsTmxQRTRXdzBaUDFOK3RPZzkxREc4T3FGQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzMDUyCWZpbGU6UG9sYXJfMC4yLjEyX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xMgpGbnBOOXhDM296NFM0VmprenZIU3FtdlJBT1lXelJMZ3kvRDhxMThqWElJTnptclRrTzdGL3NERVI2WWthM0JlaHVoRkRRbS90Q3dST0ZnQXlBQmhDUT09Cg==",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.deb"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S05iZ056WUVNMDBzYkQ3aFN1eStScVV1Vk1hUmtxcyt5c2xTaHBya3VwS1Azb1l1eEErVU85a3RSazVHUXA5eWlFT1AxTEY0dG1xWDBwbHU2TUhTbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzMDUzCWZpbGU6UG9sYXJfMC4yLjEyX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjEyCmpYRHpNc09OR0V0SWRjY0t3STZHdWVxTnBPRThGaW1oVGdid0xYd2dZUzl0Zmt1emtlM3BpNDBIMXp3L25SNUk2ek9sWW5rREQyRW80Q2ZOaGZzRUFBPT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.AppImage"
+    }
+  },
+  "polar": {
+    "downloads": {
+      "linux-x86_64-deb": {
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.deb",
+        "label": "Ubuntu, Debian o Mint (.deb)",
+        "size": 16120942
+      },
+      "linux-x86_64-appimage": {
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.AppImage",
+        "label": "Otro Linux (AppImage)",
+        "size": 15317496
+      }
+    },
+    "systems": {
+      "android": {
+        "version": "0.2.12",
+        "notes": "Polar llega a Linux, a Android y al televisor, y suma una consola del otro equipo.\n\nPara todos\n\n• Polar para Linux. Se instala en Ubuntu 22.04 o más nuevo y en Debian 12 o más nuevo. Sirve para conectarte a otros equipos y para que se conecten al tuyo, igual que en Windows.\n• Polar para Android. Conectate a tus equipos desde el teléfono o la tablet. También sirve al revés: desde una computadora podés ver y manejar un teléfono, siempre que quien lo tiene lo acepte.\n• En el televisor. La misma app anda en Android TV y Google TV, y se maneja con el control remoto.\n• Una sola página para bajar Polar. En Descargas elegís el sistema y te dice cómo se instala.\n• Un solo código de licencia para todos los sistemas.\n\nPara técnicos y administradores\n\n• Consola del otro equipo. Un botón nuevo en la barra abre una consola al lado de la pantalla: PowerShell en Windows, la del sistema en Linux. Corre con la cuenta de quien está usando el equipo, y esa persona ve que está abierta y la puede cerrar. Al aceptar, el permiso viene prendido, como los demás.\n• El panel recuerda tu sesión por 30 días, como la web.\n• Para la consola hace falta la 0.2.12 en los dos equipos. Lo demás sigue funcionando con versiones anteriores.",
+        "pub_date": "2026-12-27T14:54:57Z",
+        "downloads": {
+          "android-apk": {
+            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_android.apk",
+            "label": "Descargar para Android (.apk)",
+            "size": 22096356
+          }
+        }
+      }
     }
   }
 }
