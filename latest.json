@@ -1,42 +1,42 @@
 {
-  "version": "0.2.12",
-  "notes": "Polar llega a Linux, a Android y al televisor, y suma una consola del otro equipo.\n\nPara todos\n\n• Polar para Linux. Se instala en Ubuntu 22.04 o más nuevo y en Debian 12 o más nuevo. Sirve para conectarte a otros equipos y para que se conecten al tuyo, igual que en Windows.\n• Polar para Android. Conectate a tus equipos desde el teléfono o la tablet. También sirve al revés: desde una computadora podés ver y manejar un teléfono, siempre que quien lo tiene lo acepte.\n• En el televisor. La misma app anda en Android TV y Google TV, y se maneja con el control remoto.\n• Una sola página para bajar Polar. En Descargas elegís el sistema y te dice cómo se instala.\n• Un solo código de licencia para todos los sistemas.\n\nPara técnicos y administradores\n\n• Consola del otro equipo. Un botón nuevo en la barra abre una consola al lado de la pantalla: PowerShell en Windows, la del sistema en Linux. Corre con la cuenta de quien está usando el equipo, y esa persona ve que está abierta y la puede cerrar. Al aceptar, el permiso viene prendido, como los demás.\n• El panel recuerda tu sesión por 30 días, como la web.\n• Para la consola hace falta la 0.2.12 en los dos equipos. Lo demás sigue funcionando con versiones anteriores.",
-  "pub_date": "2026-12-27T14:54:57Z",
+  "version": "0.2.13",
+  "notes": "Se ve cómo avanza la actualización, no corta a quien está ayudando, y el teléfono muestra su ID apenas abrís Polar.\n\nPara todos\n\n• Se ve cómo avanza la actualización. Una barra muestra cuánto falta para bajarla y después que se está instalando. Si algo falla, te lo dice enseguida.\n• Actualizar no corta a quien está ayudando. Si tenés abierta la ventana de otro equipo, la versión nueva se instala cuando la cierres. Esto y la barra se notan desde la próxima actualización: esta todavía se instala como antes.\n• En el teléfono, tu ID está en Inicio, con el nombre y un botón para copiarlo. Para que alguien entre, tocá \"Recibir ayuda\".\n• \"Terminar\" es inmediato, aunque el servidor de Polar no responda en ese momento.\n• Olvidar una contraseña recordada. Está en el panel Sesión, mientras estás conectado.\n\nPara técnicos y administradores\n\n• Si el teléfono al que llamás no está esperando ayuda, Polar te dice qué tiene que tocar la persona.\n• Si la pantalla del otro equipo no se puede abrir, te enterás en el momento. Antes esperabas 45 segundos.\n• Un archivo recibido cuyo nombre empieza con puntos y espacios ya no queda oculto.",
+  "pub_date": "2026-12-28T12:21:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JRODVFNlpZNmN5a1Bwc0RiTXAzWFh6ZHJtdzNuZXN0Y2szNzlVLzV6RWJBeWNWRnNBS3NKSDlVOWNCamdVSHdiQ0ZLa2JDcy9NZDQyNlJBVkgyMWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzMjk2CWZpbGU6UG9sYXJfMC4yLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTIKSnM2am1mRXlwTVpTKzdHZkFkQk1PY296cG1IbmRZdkJxbkk5bDlOL0x2bkMxL1lQMFlNeE9lRVkrMklLY3grYzFweXZQcWdxM2FSc09zL3UrejRrQ0E9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FxbzBLcTRxWlcwY1ZFR0JuZzJjeFkzNFdXTHdPc1hHbWZUWG1iMzk0NHVZdkRnb1VUSTVSWVVpRVcxRzhIVXhraFpHYkdWdHY2UHE2TjlteTdzbUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwNTEwCWZpbGU6UG9sYXJfMC4yLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTMKQU1YVzdoaVJacEFBZE9xMkVDU0puQTRKdExDelIrR1A1ZDB6MGUyWVpaMk9YRW43UUE5SFFtL0wvMUlPa2xtTXJ0Sk1MWVhHU0lZaHhFdXIxV1ozRGc9PQo=",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JzMEVqelNlRkN1WExlQVkyR2c0c2NZTGRsemhHbXFtMXE4bVB4MzVyZ1I3UEh4Y1FwbkI1djAwRFNsTmxQRTRXdzBaUDFOK3RPZzkxREc4T3FGQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzMDUyCWZpbGU6UG9sYXJfMC4yLjEyX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xMgpGbnBOOXhDM296NFM0VmprenZIU3FtdlJBT1lXelJMZ3kvRDhxMThqWElJTnptclRrTzdGL3NERVI2WWthM0JlaHVoRkRRbS90Q3dST0ZnQXlBQmhDUT09Cg==",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FENWV4T0hZaS91SXdReE1ENUNaSDdnOUZxOFA1VW9rOXBXQ052V1JKbnBQMVdpZzFuSk8vWWZwalJOM2JWTWFtZnF3YWtFKzlpYWpBVTFBanFXSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwMTc5CWZpbGU6UG9sYXJfMC4yLjEzX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xMwpnRzZDZmR4bS9xd0ZROG1iS0NFMyt2UkMvdEhUbWZvdGFsMU9LbGVQM2d3cmJ0YnhjVmo3VEFyUTE2Qm9kZU9tSExTbXpuSGx3K0V3NkY5dnhBd3FCUT09Cg==",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S05iZ056WUVNMDBzYkQ3aFN1eStScVV1Vk1hUmtxcyt5c2xTaHBya3VwS1Azb1l1eEErVU85a3RSazVHUXA5eWlFT1AxTEY0dG1xWDBwbHU2TUhTbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzMDUzCWZpbGU6UG9sYXJfMC4yLjEyX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjEyCmpYRHpNc09OR0V0SWRjY0t3STZHdWVxTnBPRThGaW1oVGdid0xYd2dZUzl0Zmt1emtlM3BpNDBIMXp3L25SNUk2ek9sWW5rREQyRW80Q2ZOaGZzRUFBPT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JjNENHNFNMbWxyMDRBdm9xZEJhTEFWTXoyMnZiRE5LRGIwZjhFNDJubkpGRmJwcloyclVlcXhDc2FhYWhKVjF3SWJ1M3Q4STB0V2ZTeGJPM3ZQbVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwMTc5CWZpbGU6UG9sYXJfMC4yLjEzX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjEzCkFmSmpHVUxrUzl6Z1BLeCthODlXZ1hCdzZlbXRZWHNBdU5yQTArTVlZZnNEbUsvS28zTGRSRzgyODZJOFRQZTdWWXVoVGp3d2NkbFkyMkVYMy9nY0JnPT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.AppImage"
     }
   },
   "polar": {
     "downloads": {
       "linux-x86_64-deb": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.deb",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.deb",
         "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16120942
+        "size": 16129540
       },
       "linux-x86_64-appimage": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_amd64.AppImage",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.AppImage",
         "label": "Otro Linux (AppImage)",
-        "size": 15317496
+        "size": 15313400
       }
     },
     "systems": {
       "android": {
-        "version": "0.2.12",
-        "notes": "Polar llega a Linux, a Android y al televisor, y suma una consola del otro equipo.\n\nPara todos\n\n• Polar para Linux. Se instala en Ubuntu 22.04 o más nuevo y en Debian 12 o más nuevo. Sirve para conectarte a otros equipos y para que se conecten al tuyo, igual que en Windows.\n• Polar para Android. Conectate a tus equipos desde el teléfono o la tablet. También sirve al revés: desde una computadora podés ver y manejar un teléfono, siempre que quien lo tiene lo acepte.\n• En el televisor. La misma app anda en Android TV y Google TV, y se maneja con el control remoto.\n• Una sola página para bajar Polar. En Descargas elegís el sistema y te dice cómo se instala.\n• Un solo código de licencia para todos los sistemas.\n\nPara técnicos y administradores\n\n• Consola del otro equipo. Un botón nuevo en la barra abre una consola al lado de la pantalla: PowerShell en Windows, la del sistema en Linux. Corre con la cuenta de quien está usando el equipo, y esa persona ve que está abierta y la puede cerrar. Al aceptar, el permiso viene prendido, como los demás.\n• El panel recuerda tu sesión por 30 días, como la web.\n• Para la consola hace falta la 0.2.12 en los dos equipos. Lo demás sigue funcionando con versiones anteriores.",
-        "pub_date": "2026-12-27T14:54:57Z",
+        "version": "0.2.13",
+        "notes": "Se ve cómo avanza la actualización, no corta a quien está ayudando, y el teléfono muestra su ID apenas abrís Polar.\n\nPara todos\n\n• Se ve cómo avanza la actualización. Una barra muestra cuánto falta para bajarla y después que se está instalando. Si algo falla, te lo dice enseguida.\n• Actualizar no corta a quien está ayudando. Si tenés abierta la ventana de otro equipo, la versión nueva se instala cuando la cierres. Esto y la barra se notan desde la próxima actualización: esta todavía se instala como antes.\n• En el teléfono, tu ID está en Inicio, con el nombre y un botón para copiarlo. Para que alguien entre, tocá \"Recibir ayuda\".\n• \"Terminar\" es inmediato, aunque el servidor de Polar no responda en ese momento.\n• Olvidar una contraseña recordada. Está en el panel Sesión, mientras estás conectado.\n\nPara técnicos y administradores\n\n• Si el teléfono al que llamás no está esperando ayuda, Polar te dice qué tiene que tocar la persona.\n• Si la pantalla del otro equipo no se puede abrir, te enterás en el momento. Antes esperabas 45 segundos.\n• Un archivo recibido cuyo nombre empieza con puntos y espacios ya no queda oculto.",
+        "pub_date": "2026-12-28T12:21:52Z",
         "downloads": {
           "android-apk": {
-            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.12/Polar_0.2.12_android.apk",
+            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_android.apk",
             "label": "Descargar para Android (.apk)",
             "size": 22096356
           }
