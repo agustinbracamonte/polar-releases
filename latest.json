@@ -1,44 +1,44 @@
 {
-  "version": "0.2.13",
-  "notes": "Se ve cómo avanza la actualización, no corta a quien está ayudando, y el teléfono muestra su ID apenas abrís Polar.\n\nPara todos\n\n• Se ve cómo avanza la actualización. Una barra muestra cuánto falta para bajarla y después que se está instalando. Si algo falla, te lo dice enseguida.\n• Actualizar no corta a quien está ayudando. Si tenés abierta la ventana de otro equipo, la versión nueva se instala cuando la cierres. Esto y la barra se notan desde la próxima actualización: esta todavía se instala como antes.\n• En el teléfono, tu ID está en Inicio, con el nombre y un botón para copiarlo. Para que alguien entre, tocá \"Recibir ayuda\".\n• \"Terminar\" es inmediato, aunque el servidor de Polar no responda en ese momento.\n• Olvidar una contraseña recordada. Está en el panel Sesión, mientras estás conectado.\n\nPara técnicos y administradores\n\n• Si el teléfono al que llamás no está esperando ayuda, Polar te dice qué tiene que tocar la persona.\n• Si la pantalla del otro equipo no se puede abrir, te enterás en el momento. Antes esperabas 45 segundos.\n• Un archivo recibido cuyo nombre empieza con puntos y espacios ya no queda oculto.",
-  "pub_date": "2026-12-28T12:21:52Z",
+  "version": "0.2.14",
+  "notes": "Copiás en una PC y pegás en la otra como siempre, ves quién está en línea, te llevás tus contactos a otro equipo y la app de Android se actualiza sola.\n\nPara todos\n\n• Copiar y pegar entre las dos PC, sin vueltas. Lo que copiás en una queda listo para pegar en la otra, con Ctrl + V o con clic derecho, en los dos sentidos: texto, imágenes y archivos. También lo que ya tenías copiado antes de conectarte.\n• La ventanita de la sesión se achica sola. Queda una pestaña chica con el nombre de quien está conectado. Se abre al pasarle el mouse o cuando pasa algo, y la podés dejar fija.\n• Sabés quién está en línea. Cada equipo de Recientes y Favoritos tiene un punto: verde si está conectado a Polar, rojo si no. Cambia solo.\n• Llevá tus equipos a otra PC o al teléfono. Con \"Exportar\" e \"Importar\", al lado de Recientes. Si hay repetidos, elegís con qué nombre te quedás. El archivo nunca lleva contraseñas.\n• Más equipos guardados. Hasta 1.000, con \"Ver todos\" y un buscador. Ahora también podés quitar uno de la lista.\n• La app de Android se actualiza desde la app, como en la PC: te avisa, tocás \"Actualizar\" y se instala. Esta es la última vez que la tenés que bajar de la página. La primera vez, Android te va a pedir permiso para que Polar instale apps.\n\nPara técnicos y administradores\n\n• El punto muestra solo equipos a los que ya se conectó alguien con tu misma licencia.\n• Lo que copiás de un gestor de contraseñas no viaja solo: va cuando apretás Ctrl + V.\n• Mientras estás conectado, lo que copies en tu PC llega al otro equipo.",
+  "pub_date": "2026-12-28T20:59:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FxbzBLcTRxWlcwY1ZFR0JuZzJjeFkzNFdXTHdPc1hHbWZUWG1iMzk0NHVZdkRnb1VUSTVSWVVpRVcxRzhIVXhraFpHYkdWdHY2UHE2TjlteTdzbUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwNTEwCWZpbGU6UG9sYXJfMC4yLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTMKQU1YVzdoaVJacEFBZE9xMkVDU0puQTRKdExDelIrR1A1ZDB6MGUyWVpaMk9YRW43UUE5SFFtL0wvMUlPa2xtTXJ0Sk1MWVhHU0lZaHhFdXIxV1ozRGc9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0Q4am9qbEExWkxmVVlXeFMwVGh4UE1xSk1BMW9tN2doTUlpNDNmbkozOHc0S2tIV0hrUmxKUVpoWGdzTEVhQ0V0bGFUdEVPWjVhMlo1VktMZmx0TVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxNTg3CWZpbGU6UG9sYXJfMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKUWJoS2VPWmk0LzdYUjBrWjBJeWhmV2NBVGFkWFRWVWhkUDFwLytjNkNPbkVXRHRDUVcxcStEcTdYYUttZXM5Uk83Y1czbWNwdVdiakxCQ1BhR3FUQXc9PQo=",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FENWV4T0hZaS91SXdReE1ENUNaSDdnOUZxOFA1VW9rOXBXQ052V1JKbnBQMVdpZzFuSk8vWWZwalJOM2JWTWFtZnF3YWtFKzlpYWpBVTFBanFXSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwMTc5CWZpbGU6UG9sYXJfMC4yLjEzX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xMwpnRzZDZmR4bS9xd0ZROG1iS0NFMyt2UkMvdEhUbWZvdGFsMU9LbGVQM2d3cmJ0YnhjVmo3VEFyUTE2Qm9kZU9tSExTbXpuSGx3K0V3NkY5dnhBd3FCUT09Cg==",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S01nU0RycmRhekh1R3JCcnhvMnRURG10UFM0a0ZIdUx5aUVzMVNFUG40VWU3ZFZROGh0MkNBUkVuMUpuSWI1ZmsvSGJMTFZ5L3pHRlJzZnpKU3JmcUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxMjUwCWZpbGU6UG9sYXJfMC4yLjE0X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNApGUWhPdlJLazBsbC9FUGs3R0d5Z3NGb1d5anM2MVo3S2J1eExRTkV3bERiYll2aU5QM1hjS2ZwUFA1M3puOHBnem4xTkhyY0p4WG5PbklPSWovMUpBQT09Cg==",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JjNENHNFNMbWxyMDRBdm9xZEJhTEFWTXoyMnZiRE5LRGIwZjhFNDJubkpGRmJwcloyclVlcXhDc2FhYWhKVjF3SWJ1M3Q4STB0V2ZTeGJPM3ZQbVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwMTc5CWZpbGU6UG9sYXJfMC4yLjEzX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjEzCkFmSmpHVUxrUzl6Z1BLeCthODlXZ1hCdzZlbXRZWHNBdU5yQTArTVlZZnNEbUsvS28zTGRSRzgyODZJOFRQZTdWWXVoVGp3d2NkbFkyMkVYMy9nY0JnPT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0RjYWRBWXdGcFFUd1loNnRocVZsUXdZcUJSY3lraURFQTJrNDN4RUg3UzlSRzRBMXJJS0huSS9kTjdSR05BNy9WNXdUcmxzRFBINjlHOVIzUFlQaHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxMjUxCWZpbGU6UG9sYXJfMC4yLjE0X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE0CjZObkpvNzZCOCs5M3FIaTljRDJ6b0NCbXg0Uzg4THZyN2x0dzA1QXYwd291YStDVVFEK1pOaHYvM24wUGdvV1ZjUE1uVFdhd2RYeXExbU1SaWhYZkJ3PT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.AppImage"
     }
   },
   "polar": {
     "downloads": {
       "linux-x86_64-deb": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.deb",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.deb",
         "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16129540
+        "size": 16178988
       },
       "linux-x86_64-appimage": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_amd64.AppImage",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.AppImage",
         "label": "Otro Linux (AppImage)",
-        "size": 15313400
+        "size": 15358456
       }
     },
     "systems": {
       "android": {
-        "version": "0.2.13",
-        "notes": "Se ve cómo avanza la actualización, no corta a quien está ayudando, y el teléfono muestra su ID apenas abrís Polar.\n\nPara todos\n\n• Se ve cómo avanza la actualización. Una barra muestra cuánto falta para bajarla y después que se está instalando. Si algo falla, te lo dice enseguida.\n• Actualizar no corta a quien está ayudando. Si tenés abierta la ventana de otro equipo, la versión nueva se instala cuando la cierres. Esto y la barra se notan desde la próxima actualización: esta todavía se instala como antes.\n• En el teléfono, tu ID está en Inicio, con el nombre y un botón para copiarlo. Para que alguien entre, tocá \"Recibir ayuda\".\n• \"Terminar\" es inmediato, aunque el servidor de Polar no responda en ese momento.\n• Olvidar una contraseña recordada. Está en el panel Sesión, mientras estás conectado.\n\nPara técnicos y administradores\n\n• Si el teléfono al que llamás no está esperando ayuda, Polar te dice qué tiene que tocar la persona.\n• Si la pantalla del otro equipo no se puede abrir, te enterás en el momento. Antes esperabas 45 segundos.\n• Un archivo recibido cuyo nombre empieza con puntos y espacios ya no queda oculto.",
-        "pub_date": "2026-12-28T12:21:52Z",
+        "version": "0.2.14",
+        "notes": "Copiás en una PC y pegás en la otra como siempre, ves quién está en línea, te llevás tus contactos a otro equipo y la app de Android se actualiza sola.\n\nPara todos\n\n• Copiar y pegar entre las dos PC, sin vueltas. Lo que copiás en una queda listo para pegar en la otra, con Ctrl + V o con clic derecho, en los dos sentidos: texto, imágenes y archivos. También lo que ya tenías copiado antes de conectarte.\n• La ventanita de la sesión se achica sola. Queda una pestaña chica con el nombre de quien está conectado. Se abre al pasarle el mouse o cuando pasa algo, y la podés dejar fija.\n• Sabés quién está en línea. Cada equipo de Recientes y Favoritos tiene un punto: verde si está conectado a Polar, rojo si no. Cambia solo.\n• Llevá tus equipos a otra PC o al teléfono. Con \"Exportar\" e \"Importar\", al lado de Recientes. Si hay repetidos, elegís con qué nombre te quedás. El archivo nunca lleva contraseñas.\n• Más equipos guardados. Hasta 1.000, con \"Ver todos\" y un buscador. Ahora también podés quitar uno de la lista.\n• La app de Android se actualiza desde la app, como en la PC: te avisa, tocás \"Actualizar\" y se instala. Esta es la última vez que la tenés que bajar de la página. La primera vez, Android te va a pedir permiso para que Polar instale apps.\n\nPara técnicos y administradores\n\n• El punto muestra solo equipos a los que ya se conectó alguien con tu misma licencia.\n• Lo que copiás de un gestor de contraseñas no viaja solo: va cuando apretás Ctrl + V.\n• Mientras estás conectado, lo que copies en tu PC llega al otro equipo.",
+        "pub_date": "2026-12-28T20:59:49Z",
         "downloads": {
           "android-apk": {
-            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.13/Polar_0.2.13_android.apk",
+            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_android.apk",
             "label": "Descargar para Android (.apk)",
-            "size": 22096356
+            "size": 22149604
           }
         }
       }
