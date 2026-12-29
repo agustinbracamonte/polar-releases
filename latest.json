@@ -1,44 +1,44 @@
 {
-  "version": "0.2.14",
-  "notes": "Copiás en una PC y pegás en la otra como siempre, ves quién está en línea, te llevás tus contactos a otro equipo y la app de Android se actualiza sola.\n\nPara todos\n\n• Copiar y pegar entre las dos PC, sin vueltas. Lo que copiás en una queda listo para pegar en la otra, con Ctrl + V o con clic derecho, en los dos sentidos: texto, imágenes y archivos. También lo que ya tenías copiado antes de conectarte.\n• La ventanita de la sesión se achica sola. Queda una pestaña chica con el nombre de quien está conectado. Se abre al pasarle el mouse o cuando pasa algo, y la podés dejar fija.\n• Sabés quién está en línea. Cada equipo de Recientes y Favoritos tiene un punto: verde si está conectado a Polar, rojo si no. Cambia solo.\n• Llevá tus equipos a otra PC o al teléfono. Con \"Exportar\" e \"Importar\", al lado de Recientes. Si hay repetidos, elegís con qué nombre te quedás. El archivo nunca lleva contraseñas.\n• Más equipos guardados. Hasta 1.000, con \"Ver todos\" y un buscador. Ahora también podés quitar uno de la lista.\n• La app de Android se actualiza desde la app, como en la PC: te avisa, tocás \"Actualizar\" y se instala. Esta es la última vez que la tenés que bajar de la página. La primera vez, Android te va a pedir permiso para que Polar instale apps.\n\nPara técnicos y administradores\n\n• El punto muestra solo equipos a los que ya se conectó alguien con tu misma licencia.\n• Lo que copiás de un gestor de contraseñas no viaja solo: va cuando apretás Ctrl + V.\n• Mientras estás conectado, lo que copies en tu PC llega al otro equipo.",
-  "pub_date": "2026-12-28T20:59:49Z",
+  "version": "0.2.15",
+  "notes": "Si el otro equipo está ocupado te lo dice y entrás apenas se libera, copiar muchos archivos es más rápido y no se pierde ninguno, y Ajustes queda en lo que se usa.\n\nPara todos\n\n• \"Está ocupado\". Si alguien ya está conectado a ese equipo, Polar te lo dice y te conecta apenas se libera. Hace falta la 0.2.15 en el equipo al que entrás.\n• Copiar muchos archivos de una vez. Miles de archivos chicos llegan bastante más rápido. Si alguno no se pudo leer, te dice cuáles faltaron y \"Reintentar\" trae solo esos.\n• \"Descargar todo\" trae todo. Con muchos archivos chicos se perdían algunos y decía \"Recibido\" igual. Ahora llegan todos, y \"Recibido\" quiere decir que ya está en tu disco.\n• Ajustes, más corto. A la vista queda lo de todos los días. Lo demás está en \"Avanzado\".\n• Si no hay conexión, te enterás enseguida. Ninguna pantalla se queda esperando sin decir nada.\n• En Linux, lo que copiás o arrastrás desde el otro equipo se pega en cualquier carpeta, y la ventanita de la sesión se puede mover.\n• En Android 17, Polar ya no se cierra sola unos segundos después de actualizarse.\n\nPara técnicos y administradores\n\n• Al crear otro enlace de soporte, podés anotar para quién es.\n• La ventanita de la sesión se usa entera con el teclado, y la ayuda de cada botón ya no lo tapa.\n• En el panel, si se corta la conexión al cargar un cliente o un pago, reintentar no lo carga dos veces.",
+  "pub_date": "2026-12-29T11:08:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0Q4am9qbEExWkxmVVlXeFMwVGh4UE1xSk1BMW9tN2doTUlpNDNmbkozOHc0S2tIV0hrUmxKUVpoWGdzTEVhQ0V0bGFUdEVPWjVhMlo1VktMZmx0TVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxNTg3CWZpbGU6UG9sYXJfMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKUWJoS2VPWmk0LzdYUjBrWjBJeWhmV2NBVGFkWFRWVWhkUDFwLytjNkNPbkVXRHRDUVcxcStEcTdYYUttZXM5Uk83Y1czbWNwdVdiakxCQ1BhR3FUQXc9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S1BqTnBHK2lZU2xmZkcvV2hZMVpkNUlzdk1jcjNhbnJabDRRQXd6SDdyb3dlU1J1ZFJUaWFOL2NpNWdWbGdjaEdFN2hqckVpNzl2emNCZ0ViZ1hjRFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyNTIzCWZpbGU6UG9sYXJfMC4yLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTUKYUU1ZTFDeXNueHBjUm83MnE2WEN0U3V6TjRPSE5wTy8yZjRTNFFUNjE2N0phY3AvMnN4QUZnUW5nZ0d0UFkrdUhaSWRMVjMvaFBZZGpra2MvNUpZQWc9PQo=",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S01nU0RycmRhekh1R3JCcnhvMnRURG10UFM0a0ZIdUx5aUVzMVNFUG40VWU3ZFZROGh0MkNBUkVuMUpuSWI1ZmsvSGJMTFZ5L3pHRlJzZnpKU3JmcUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxMjUwCWZpbGU6UG9sYXJfMC4yLjE0X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNApGUWhPdlJLazBsbC9FUGs3R0d5Z3NGb1d5anM2MVo3S2J1eExRTkV3bERiYll2aU5QM1hjS2ZwUFA1M3puOHBnem4xTkhyY0p4WG5PbklPSWovMUpBQT09Cg==",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0dBQW5zZDFqcW95UVJMTkg0VHZmeFhnak1wM2ZmcTZlb0lLUmpuV3hGQjR3L1B4dFlpcnB6aXJSYm5BV2orZi9SRGZ4bEpUT0xRNi9kUGw0dlJPL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyMzMzCWZpbGU6UG9sYXJfMC4yLjE1X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNQpyWlovRHJUZjJNbjN6V2lQQ0IxMm8vbXlsenV2QVVSTVJYaWNOZm10NlVib29mVTZxSDZ1VkZ6MjJ0b1c3YjBmSGhEZms5RE1pTllGRHRtZFQvOXpDZz09Cg==",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0RjYWRBWXdGcFFUd1loNnRocVZsUXdZcUJSY3lraURFQTJrNDN4RUg3UzlSRzRBMXJJS0huSS9kTjdSR05BNy9WNXdUcmxzRFBINjlHOVIzUFlQaHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxMjUxCWZpbGU6UG9sYXJfMC4yLjE0X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE0CjZObkpvNzZCOCs5M3FIaTljRDJ6b0NCbXg0Uzg4THZyN2x0dzA1QXYwd291YStDVVFEK1pOaHYvM24wUGdvV1ZjUE1uVFdhd2RYeXExbU1SaWhYZkJ3PT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FoVDljWFJnSjhHVHBsUEc0aS9VaFhxRWkxb1kvdkdWQm9mYUFmWmJOQ1l1SUN1K1h1YWpPMEZ4NlZyT2dEZTJyWXVBVzFveUxybWwvSlR6TlI2UkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyMzM0CWZpbGU6UG9sYXJfMC4yLjE1X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE1Cjl5bm9MYzhLSEdLVnVHY2YrZDlBcVovR1R6Mlk3Lzl1citNeXFCSWw4Q1k4SUg1UzdadDk1TXIvdlF5WU95TWRpL0JPeGxDL1NBeHM5Qy85c3RWWUR3PT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.AppImage"
     }
   },
   "polar": {
     "downloads": {
       "linux-x86_64-deb": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.deb",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.deb",
         "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16178988
+        "size": 16481644
       },
       "linux-x86_64-appimage": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_amd64.AppImage",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.AppImage",
         "label": "Otro Linux (AppImage)",
-        "size": 15358456
+        "size": 15628792
       }
     },
     "systems": {
       "android": {
-        "version": "0.2.14",
-        "notes": "Copiás en una PC y pegás en la otra como siempre, ves quién está en línea, te llevás tus contactos a otro equipo y la app de Android se actualiza sola.\n\nPara todos\n\n• Copiar y pegar entre las dos PC, sin vueltas. Lo que copiás en una queda listo para pegar en la otra, con Ctrl + V o con clic derecho, en los dos sentidos: texto, imágenes y archivos. También lo que ya tenías copiado antes de conectarte.\n• La ventanita de la sesión se achica sola. Queda una pestaña chica con el nombre de quien está conectado. Se abre al pasarle el mouse o cuando pasa algo, y la podés dejar fija.\n• Sabés quién está en línea. Cada equipo de Recientes y Favoritos tiene un punto: verde si está conectado a Polar, rojo si no. Cambia solo.\n• Llevá tus equipos a otra PC o al teléfono. Con \"Exportar\" e \"Importar\", al lado de Recientes. Si hay repetidos, elegís con qué nombre te quedás. El archivo nunca lleva contraseñas.\n• Más equipos guardados. Hasta 1.000, con \"Ver todos\" y un buscador. Ahora también podés quitar uno de la lista.\n• La app de Android se actualiza desde la app, como en la PC: te avisa, tocás \"Actualizar\" y se instala. Esta es la última vez que la tenés que bajar de la página. La primera vez, Android te va a pedir permiso para que Polar instale apps.\n\nPara técnicos y administradores\n\n• El punto muestra solo equipos a los que ya se conectó alguien con tu misma licencia.\n• Lo que copiás de un gestor de contraseñas no viaja solo: va cuando apretás Ctrl + V.\n• Mientras estás conectado, lo que copies en tu PC llega al otro equipo.",
-        "pub_date": "2026-12-28T20:59:49Z",
+        "version": "0.2.15",
+        "notes": "Si el otro equipo está ocupado te lo dice y entrás apenas se libera, copiar muchos archivos es más rápido y no se pierde ninguno, y Ajustes queda en lo que se usa.\n\nPara todos\n\n• \"Está ocupado\". Si alguien ya está conectado a ese equipo, Polar te lo dice y te conecta apenas se libera. Hace falta la 0.2.15 en el equipo al que entrás.\n• Copiar muchos archivos de una vez. Miles de archivos chicos llegan bastante más rápido. Si alguno no se pudo leer, te dice cuáles faltaron y \"Reintentar\" trae solo esos.\n• \"Descargar todo\" trae todo. Con muchos archivos chicos se perdían algunos y decía \"Recibido\" igual. Ahora llegan todos, y \"Recibido\" quiere decir que ya está en tu disco.\n• Ajustes, más corto. A la vista queda lo de todos los días. Lo demás está en \"Avanzado\".\n• Si no hay conexión, te enterás enseguida. Ninguna pantalla se queda esperando sin decir nada.\n• En Linux, lo que copiás o arrastrás desde el otro equipo se pega en cualquier carpeta, y la ventanita de la sesión se puede mover.\n• En Android 17, Polar ya no se cierra sola unos segundos después de actualizarse.\n\nPara técnicos y administradores\n\n• Al crear otro enlace de soporte, podés anotar para quién es.\n• La ventanita de la sesión se usa entera con el teclado, y la ayuda de cada botón ya no lo tapa.\n• En el panel, si se corta la conexión al cargar un cliente o un pago, reintentar no lo carga dos veces.",
+        "pub_date": "2026-12-29T11:08:44Z",
         "downloads": {
           "android-apk": {
-            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.14/Polar_0.2.14_android.apk",
+            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_android.apk",
             "label": "Descargar para Android (.apk)",
-            "size": 22149604
+            "size": 22178276
           }
         }
       }
