@@ -1,44 +1,44 @@
 {
-  "version": "0.2.15",
-  "notes": "Si el otro equipo está ocupado te lo dice y entrás apenas se libera, copiar muchos archivos es más rápido y no se pierde ninguno, y Ajustes queda en lo que se usa.\n\nPara todos\n\n• \"Está ocupado\". Si alguien ya está conectado a ese equipo, Polar te lo dice y te conecta apenas se libera. Hace falta la 0.2.15 en el equipo al que entrás.\n• Copiar muchos archivos de una vez. Miles de archivos chicos llegan bastante más rápido. Si alguno no se pudo leer, te dice cuáles faltaron y \"Reintentar\" trae solo esos.\n• \"Descargar todo\" trae todo. Con muchos archivos chicos se perdían algunos y decía \"Recibido\" igual. Ahora llegan todos, y \"Recibido\" quiere decir que ya está en tu disco.\n• Ajustes, más corto. A la vista queda lo de todos los días. Lo demás está en \"Avanzado\".\n• Si no hay conexión, te enterás enseguida. Ninguna pantalla se queda esperando sin decir nada.\n• En Linux, lo que copiás o arrastrás desde el otro equipo se pega en cualquier carpeta, y la ventanita de la sesión se puede mover.\n• En Android 17, Polar ya no se cierra sola unos segundos después de actualizarse.\n\nPara técnicos y administradores\n\n• Al crear otro enlace de soporte, podés anotar para quién es.\n• La ventanita de la sesión se usa entera con el teclado, y la ayuda de cada botón ya no lo tapa.\n• En el panel, si se corta la conexión al cargar un cliente o un pago, reintentar no lo carga dos veces.",
-  "pub_date": "2026-12-29T11:08:44Z",
+  "version": "0.2.16",
+  "notes": "Entrás a tu televisor con Android sin que nadie toque nada allá, los archivos quedan solo donde los soltás y Polar conecta en redes donde antes no podía.\n\nPara todos\n\n• Entrá directo a tu Android TV o Google TV. Lo preparás una sola vez con el control remoto. Después ponés el ID y la contraseña y ya lo estás manejando, también después de reiniciarlo. Hace falta la 0.2.16 en el televisor.\n• También a tu celular Android, si lo necesitás. Está en Ajustes, en \"Entrada directa\". Si no lo activás, todo sigue como siempre.\n• Los archivos quedan donde los soltás. El aviso te dice en qué carpeta está, y ya no se guarda otra copia aparte.\n• \"Terminar\" corta al primer clic. Con la ventanita achicada, a veces el clic caía en otro botón.\n• Conecta en más redes. En algunas VPN y conexiones de celular Polar no llegaba a conectar, o los archivos no terminaban de pasar.\n• En Linux, si se corta una copia no queda un archivo por la mitad ni se pierde el que ya tenías. Y si algo no se pudo leer, te dice qué faltó.\n\nPara técnicos y administradores\n\n• Si Documentos o Descargas están en un servidor que no contesta, la sesión anda igual: esa carpeta dice \"No contesta\" y las demás se abren como siempre.\n• En el televisor y en el celular siempre se ve quién está conectado, y se puede cortar desde ahí.\n• De un televisor a otro, tu control remoto hace lo mismo que el de allá.",
+  "pub_date": "2026-12-29T21:02:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S1BqTnBHK2lZU2xmZkcvV2hZMVpkNUlzdk1jcjNhbnJabDRRQXd6SDdyb3dlU1J1ZFJUaWFOL2NpNWdWbGdjaEdFN2hqckVpNzl2emNCZ0ViZ1hjRFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyNTIzCWZpbGU6UG9sYXJfMC4yLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTUKYUU1ZTFDeXNueHBjUm83MnE2WEN0U3V6TjRPSE5wTy8yZjRTNFFUNjE2N0phY3AvMnN4QUZnUW5nZ0d0UFkrdUhaSWRMVjMvaFBZZGpra2MvNUpZQWc9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0dyZGx5S25ZTUdDRkJWQko5c0E4dmhncGlJb043elYwMHFYV094d2NneVFsT3pKZ0pnZmM2Qk9Pc01LMlQ5YjNqZFFHMVZBb2pGRkhlTHk5Z252NWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc4MTY5CWZpbGU6UG9sYXJfMC4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYKRk9pTDJWSmdNOFlURXJWWWxKZkdsNDR1TnZsNmhpS0h5bzBrQlFRV3JSS01ma2luQWpldW9xYldGWWxMYmRCTkJhL2F6c0s2V3NNdGpWb0JVaTlVQnc9PQo=",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0dBQW5zZDFqcW95UVJMTkg0VHZmeFhnak1wM2ZmcTZlb0lLUmpuV3hGQjR3L1B4dFlpcnB6aXJSYm5BV2orZi9SRGZ4bEpUT0xRNi9kUGw0dlJPL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyMzMzCWZpbGU6UG9sYXJfMC4yLjE1X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNQpyWlovRHJUZjJNbjN6V2lQQ0IxMm8vbXlsenV2QVVSTVJYaWNOZm10NlVib29mVTZxSDZ1VkZ6MjJ0b1c3YjBmSGhEZms5RE1pTllGRHRtZFQvOXpDZz09Cg==",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0I3cmJVcHpMM1JtWGRhRCtmbHZDeVpNTTdLR3dVR2VZRU5HSXFoK1ZZM3VweVByVlVIdHhMOENKNm1WZStOUnZOL3NKbktMK3NVR3Bzcmw3dkloUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3OTY3CWZpbGU6UG9sYXJfMC4yLjE2X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNgovcm9vd2czN2kvbTdaRGRLeTRUdWxxWGx1M05NNXAvb2F1bHJrelB0UEZjYlA2RG5wcVZaNTdidlZiQ0dYQlI4dENUdzFZM2x1dUMyamZ2NURnS3hBUT09Cg==",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FoVDljWFJnSjhHVHBsUEc0aS9VaFhxRWkxb1kvdkdWQm9mYUFmWmJOQ1l1SUN1K1h1YWpPMEZ4NlZyT2dEZTJyWXVBVzFveUxybWwvSlR6TlI2UkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyMzM0CWZpbGU6UG9sYXJfMC4yLjE1X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE1Cjl5bm9MYzhLSEdLVnVHY2YrZDlBcVovR1R6Mlk3Lzl1citNeXFCSWw4Q1k4SUg1UzdadDk1TXIvdlF5WU95TWRpL0JPeGxDL1NBeHM5Qy85c3RWWUR3PT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0QrOFl4K3hzSm1CSkJFbkpZZ2hTOVFEd3VlZmlwYzlRcTJ3Uy9JbUJVSSt5WUFWZ2NqNXhSaFRNM3RoQVZmWEppdU5TQTBPalVxd3U1V3lMU0VMbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3OTY3CWZpbGU6UG9sYXJfMC4yLjE2X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE2CmNXUjJWL2IxU0hGTWw4UjhhTFVYeE41WjZtM24xSFRuTWVxbkV1VzY2N0I4VUM4NjJIOUtld09RZFNoTlZSei9CNTBZSkp2SjQ1cFlUTzh0N0toNkJnPT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.AppImage"
     }
   },
   "polar": {
     "downloads": {
       "linux-x86_64-deb": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.deb",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.deb",
         "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16481644
+        "size": 16560994
       },
       "linux-x86_64-appimage": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_amd64.AppImage",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.AppImage",
         "label": "Otro Linux (AppImage)",
-        "size": 15628792
+        "size": 15718904
       }
     },
     "systems": {
       "android": {
-        "version": "0.2.15",
-        "notes": "Si el otro equipo está ocupado te lo dice y entrás apenas se libera, copiar muchos archivos es más rápido y no se pierde ninguno, y Ajustes queda en lo que se usa.\n\nPara todos\n\n• \"Está ocupado\". Si alguien ya está conectado a ese equipo, Polar te lo dice y te conecta apenas se libera. Hace falta la 0.2.15 en el equipo al que entrás.\n• Copiar muchos archivos de una vez. Miles de archivos chicos llegan bastante más rápido. Si alguno no se pudo leer, te dice cuáles faltaron y \"Reintentar\" trae solo esos.\n• \"Descargar todo\" trae todo. Con muchos archivos chicos se perdían algunos y decía \"Recibido\" igual. Ahora llegan todos, y \"Recibido\" quiere decir que ya está en tu disco.\n• Ajustes, más corto. A la vista queda lo de todos los días. Lo demás está en \"Avanzado\".\n• Si no hay conexión, te enterás enseguida. Ninguna pantalla se queda esperando sin decir nada.\n• En Linux, lo que copiás o arrastrás desde el otro equipo se pega en cualquier carpeta, y la ventanita de la sesión se puede mover.\n• En Android 17, Polar ya no se cierra sola unos segundos después de actualizarse.\n\nPara técnicos y administradores\n\n• Al crear otro enlace de soporte, podés anotar para quién es.\n• La ventanita de la sesión se usa entera con el teclado, y la ayuda de cada botón ya no lo tapa.\n• En el panel, si se corta la conexión al cargar un cliente o un pago, reintentar no lo carga dos veces.",
-        "pub_date": "2026-12-29T11:08:44Z",
+        "version": "0.2.16",
+        "notes": "Entrás a tu televisor con Android sin que nadie toque nada allá, los archivos quedan solo donde los soltás y Polar conecta en redes donde antes no podía.\n\nPara todos\n\n• Entrá directo a tu Android TV o Google TV. Lo preparás una sola vez con el control remoto. Después ponés el ID y la contraseña y ya lo estás manejando, también después de reiniciarlo. Hace falta la 0.2.16 en el televisor.\n• También a tu celular Android, si lo necesitás. Está en Ajustes, en \"Entrada directa\". Si no lo activás, todo sigue como siempre.\n• Los archivos quedan donde los soltás. El aviso te dice en qué carpeta está, y ya no se guarda otra copia aparte.\n• \"Terminar\" corta al primer clic. Con la ventanita achicada, a veces el clic caía en otro botón.\n• Conecta en más redes. En algunas VPN y conexiones de celular Polar no llegaba a conectar, o los archivos no terminaban de pasar.\n• En Linux, si se corta una copia no queda un archivo por la mitad ni se pierde el que ya tenías. Y si algo no se pudo leer, te dice qué faltó.\n\nPara técnicos y administradores\n\n• Si Documentos o Descargas están en un servidor que no contesta, la sesión anda igual: esa carpeta dice \"No contesta\" y las demás se abren como siempre.\n• En el televisor y en el celular siempre se ve quién está conectado, y se puede cortar desde ahí.\n• De un televisor a otro, tu control remoto hace lo mismo que el de allá.",
+        "pub_date": "2026-12-29T21:02:50Z",
         "downloads": {
           "android-apk": {
-            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.15/Polar_0.2.15_android.apk",
+            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_android.apk",
             "label": "Descargar para Android (.apk)",
-            "size": 22178276
+            "size": 22522340
           }
         }
       }
