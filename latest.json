@@ -1,43 +1,14 @@
 {
-  "version": "0.2.17",
-  "notes": "Entrás con Polar a una PC vieja con Linux, aunque tenga poca memoria y un sistema de hace años.\n\nPara todos\n\n• Polar para una PC vieja con Linux. Una descarga chica, desde Debian 11, solo para entrar a esa PC: sin ventana y sin ocupar casi memoria. La preparás una vez, con un comando que te va preguntando, y después entrás con el ID y tu contraseña, también después de un corte de luz si la PC inicia sesión sola.\n• Se ve quién entra. Esa PC muestra un aviso cuando alguien se conecta y cuando se va.\n• La contraseña, enseguida. Si a un equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.",
-  "pub_date": "2026-12-30T16:24:38Z",
+  "version": "0.2.18",
+  "notes": "Clic derecho en un equipo y tenés todo a mano: también un acceso directo en el escritorio que entra derecho.\n\nPara todos\n\n• Clic derecho en cada equipo. En Recientes y Favoritos: conectar, copiar su ID, cambiarle el nombre, guardarlo en Favoritos o quitarlo de la lista. Y si está apagado y en tu red, despertarlo.\n• Acceso directo en el escritorio. Doble clic y vas derecho a ese equipo, aunque Polar esté cerrado. Solo sirven los que creaste vos: con cualquier otro, Polar pregunta antes.\n• Olvidar una contraseña guardada, sin tener que conectarte.\n• Recientes, más prolijo. Los equipos que todavía no tienen foto se ven igual de bien que los demás.\n• Las actualizaciones bajan de Polar. En algunas conexiones no llegaban nunca.\n\nPara técnicos y administradores\n\n• Entrá a la web y al panel con la huella, el rostro, el PIN o Proton Pass, sin el código de 6 dígitos. Se agrega en Ajustes → Llaves; la contraseña y el código siguen andando.\n• En la web, Equipos muestra quién está en línea, igual que la app.",
+  "pub_date": "2026-12-30T22:42:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0piL0g0TStBTHFpVGJwcEZubXZKLzBlT2pqS0FFN29JTFZobVhYeXNUeTFLSW1KbjJSeStVMmE0d3VWQTgyRWhuNFAyVkQ3S2dvaHV5S2dUZFRaYUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3ODc2CWZpbGU6UG9sYXJfMC4yLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTcKdUdZL2REeUxXWEN1bkF6L3pVR3FLZlphMWdtS3VQOUpsVEdmb2xRcFp1R21GTzRFd2t6YlRoeXRMc2orVFIvVlZJLzVYYnJSMmR2RHV1NHZWY25WQ2c9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_x64-setup.exe"
-    },
-    "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S051NmxtTWw5TEFFdWZRZEkxL2xBb2kzZmNQOGFpcFRORGMxSkhSL3FoTjA1bEUyNjhjeHFwZ2pTZFB3d3ovRlVuMDk0amRCeXNSTUpPdVI1SStQaUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNwpJS0Q3S1FEaFhjNVJENVhZb2FJRVlkTHcvajMzTWtaUkpNTy9Jd0N6b01MdFVneHQxcGs5am1waDVBTWZCODZxR0NkYzRzRmhMNmZicjhpZ3RIUzNBUT09Cg==",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.deb"
-    },
-    "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0Q1NTgwV3laeng4QjAyNS9CVU4xdzc5ZXV6RGg3aVBsLzZZVzhISWpNbGNNNTNTZnRCc3crV0NQOHFNZ1lISWYyL3pyaWQwcFhTUzgwRzJPeXR0V0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE3CnFOSEx4aVRraC8rbVl5MVozMm5rYXlOYWt1Y0xrbWJnallxWEJWbk9HQmc1a1VQcGJtbjBZZXM1cHdWNTlseVhGekt6ZDZIVHQxRk1FcmRvZFEyZ0RBPT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.AppImage"
-    },
-    "linux-x86_64-liviano": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09qUzZxaGQ0cVl3NzNxQkJ3aFlKNmhuNFlZdEUybWpnTUxYZEdXaEV6R1ZUNXVQQ1FkUG9DRFlHNnZTMHZYdHJRcW9iNnc2T0tpLzNPSEhiZ2o4UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgzCWZpbGU6UG9sYXJfMC4yLjE3X2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjE3CnBvRXFIZFRuaHFOaVlvZlpCT1NYbWltakpLcE5STnFwK1FWRzJ0eTNQeis2U3FqcU9XbTFVM002aTlmZlFFRjhrZS9VTTV0MGhDYzJkYWhCUEtNbkNnPT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_liviano_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09ETFNMOVRMR0tvd1A5R3JLSStXZkdkN2tOeXVldnd6NytJT1lQclgxQXowWGVWa3V4ek43bFlNVjFXemxtcGdpZ21SbmRnd25PZE1JZ1o0eGtrQkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwNTUzCWZpbGU6UG9sYXJfMC4yLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTgKQWJlcWpuczVSZERWM2FNTnU1MGYzelltWEk0Mk9YWGhQUE9tK1paUWRoeWJBeWxJRzNtRWh2bFplY3kxQ3o0L1BGeDdack9nalVZZVM1U2NQUHNBQnc9PQo=",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.18_x64-setup.exe"
     }
   },
   "polar": {
-    "downloads": {
-      "linux-x86_64-deb": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.deb",
-        "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16608510
-      },
-      "linux-x86_64-appimage": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.AppImage",
-        "label": "Otro Linux (AppImage)",
-        "size": 15743480
-      },
-      "linux-x86_64-liviano": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_liviano_amd64.deb",
-        "label": "PC vieja, solo para entrar a ella (.deb)",
-        "size": 6781956
-      }
-    },
     "systems": {
       "android": {
         "version": "0.2.17",
@@ -45,9 +16,45 @@
         "pub_date": "2026-12-30T16:24:38Z",
         "downloads": {
           "android-apk": {
-            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_android.apk",
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_android.apk",
             "label": "Descargar para Android (.apk)",
             "size": 22522340
+          }
+        }
+      },
+      "linux": {
+        "version": "0.2.17",
+        "notes": "Entrás con Polar a una PC vieja con Linux, aunque tenga poca memoria y un sistema de hace años.\n\nPara todos\n\n• Polar para una PC vieja con Linux. Una descarga chica, desde Debian 11, solo para entrar a esa PC: sin ventana y sin ocupar casi memoria. La preparás una vez, con un comando que te va preguntando, y después entrás con el ID y tu contraseña, también después de un corte de luz si la PC inicia sesión sola.\n• Se ve quién entra. Esa PC muestra un aviso cuando alguien se conecta y cuando se va.\n• La contraseña, enseguida. Si a un equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.",
+        "pub_date": "2026-12-30T16:24:38Z",
+        "platforms": {
+          "linux-x86_64-deb": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S051NmxtTWw5TEFFdWZRZEkxL2xBb2kzZmNQOGFpcFRORGMxSkhSL3FoTjA1bEUyNjhjeHFwZ2pTZFB3d3ovRlVuMDk0amRCeXNSTUpPdVI1SStQaUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNwpJS0Q3S1FEaFhjNVJENVhZb2FJRVlkTHcvajMzTWtaUkpNTy9Jd0N6b01MdFVneHQxcGs5am1waDVBTWZCODZxR0NkYzRzRmhMNmZicjhpZ3RIUzNBUT09Cg==",
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.deb"
+          },
+          "linux-x86_64-appimage": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0Q1NTgwV3laeng4QjAyNS9CVU4xdzc5ZXV6RGg3aVBsLzZZVzhISWpNbGNNNTNTZnRCc3crV0NQOHFNZ1lISWYyL3pyaWQwcFhTUzgwRzJPeXR0V0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE3CnFOSEx4aVRraC8rbVl5MVozMm5rYXlOYWt1Y0xrbWJnallxWEJWbk9HQmc1a1VQcGJtbjBZZXM1cHdWNTlseVhGekt6ZDZIVHQxRk1FcmRvZFEyZ0RBPT0K",
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.AppImage"
+          },
+          "linux-x86_64-liviano": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09qUzZxaGQ0cVl3NzNxQkJ3aFlKNmhuNFlZdEUybWpnTUxYZEdXaEV6R1ZUNXVQQ1FkUG9DRFlHNnZTMHZYdHJRcW9iNnc2T0tpLzNPSEhiZ2o4UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgzCWZpbGU6UG9sYXJfMC4yLjE3X2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjE3CnBvRXFIZFRuaHFOaVlvZlpCT1NYbWltakpLcE5STnFwK1FWRzJ0eTNQeis2U3FqcU9XbTFVM002aTlmZlFFRjhrZS9VTTV0MGhDYzJkYWhCUEtNbkNnPT0K",
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_liviano_amd64.deb"
+          }
+        },
+        "downloads": {
+          "linux-x86_64-deb": {
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.deb",
+            "label": "Ubuntu, Debian o Mint (.deb)",
+            "size": 16608510
+          },
+          "linux-x86_64-appimage": {
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.AppImage",
+            "label": "Otro Linux (AppImage)",
+            "size": 15743480
+          },
+          "linux-x86_64-liviano": {
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_liviano_amd64.deb",
+            "label": "PC vieja, solo para entrar a ella (.deb)",
+            "size": 6781956
           }
         }
       }
