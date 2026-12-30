@@ -1,42 +1,51 @@
 {
-  "version": "0.2.16",
-  "notes": "Entrás a tu televisor con Android sin que nadie toque nada allá, los archivos quedan solo donde los soltás y Polar conecta en redes donde antes no podía.\n\nPara todos\n\n• Entrá directo a tu Android TV o Google TV. Lo preparás una sola vez con el control remoto. Después ponés el ID y la contraseña y ya lo estás manejando, también después de reiniciarlo. Hace falta la 0.2.16 en el televisor.\n• También a tu celular Android, si lo necesitás. Está en Ajustes, en \"Entrada directa\". Si no lo activás, todo sigue como siempre.\n• Los archivos quedan donde los soltás. El aviso te dice en qué carpeta está, y ya no se guarda otra copia aparte.\n• \"Terminar\" corta al primer clic. Con la ventanita achicada, a veces el clic caía en otro botón.\n• Conecta en más redes. En algunas VPN y conexiones de celular Polar no llegaba a conectar, o los archivos no terminaban de pasar.\n• En Linux, si se corta una copia no queda un archivo por la mitad ni se pierde el que ya tenías. Y si algo no se pudo leer, te dice qué faltó.\n\nPara técnicos y administradores\n\n• Si Documentos o Descargas están en un servidor que no contesta, la sesión anda igual: esa carpeta dice \"No contesta\" y las demás se abren como siempre.\n• En el televisor y en el celular siempre se ve quién está conectado, y se puede cortar desde ahí.\n• De un televisor a otro, tu control remoto hace lo mismo que el de allá.",
-  "pub_date": "2026-12-29T21:02:50Z",
+  "version": "0.2.17",
+  "notes": "Entrás con Polar a una PC vieja con Linux, aunque tenga poca memoria y un sistema de hace años.\n\nPara todos\n\n• Polar para una PC vieja con Linux. Una descarga chica, desde Debian 11, solo para entrar a esa PC: sin ventana y sin ocupar casi memoria. La preparás una vez, con un comando que te va preguntando, y después entrás con el ID y tu contraseña, también después de un corte de luz si la PC inicia sesión sola.\n• Se ve quién entra. Esa PC muestra un aviso cuando alguien se conecta y cuando se va.\n• La contraseña, enseguida. Si a un equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.",
+  "pub_date": "2026-12-30T16:24:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0dyZGx5S25ZTUdDRkJWQko5c0E4dmhncGlJb043elYwMHFYV094d2NneVFsT3pKZ0pnZmM2Qk9Pc01LMlQ5YjNqZFFHMVZBb2pGRkhlTHk5Z252NWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc4MTY5CWZpbGU6UG9sYXJfMC4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYKRk9pTDJWSmdNOFlURXJWWWxKZkdsNDR1TnZsNmhpS0h5bzBrQlFRV3JSS01ma2luQWpldW9xYldGWWxMYmRCTkJhL2F6c0s2V3NNdGpWb0JVaTlVQnc9PQo=",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0piL0g0TStBTHFpVGJwcEZubXZKLzBlT2pqS0FFN29JTFZobVhYeXNUeTFLSW1KbjJSeStVMmE0d3VWQTgyRWhuNFAyVkQ3S2dvaHV5S2dUZFRaYUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3ODc2CWZpbGU6UG9sYXJfMC4yLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTcKdUdZL2REeUxXWEN1bkF6L3pVR3FLZlphMWdtS3VQOUpsVEdmb2xRcFp1R21GTzRFd2t6YlRoeXRMc2orVFIvVlZJLzVYYnJSMmR2RHV1NHZWY25WQ2c9PQo=",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0I3cmJVcHpMM1JtWGRhRCtmbHZDeVpNTTdLR3dVR2VZRU5HSXFoK1ZZM3VweVByVlVIdHhMOENKNm1WZStOUnZOL3NKbktMK3NVR3Bzcmw3dkloUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3OTY3CWZpbGU6UG9sYXJfMC4yLjE2X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNgovcm9vd2czN2kvbTdaRGRLeTRUdWxxWGx1M05NNXAvb2F1bHJrelB0UEZjYlA2RG5wcVZaNTdidlZiQ0dYQlI4dENUdzFZM2x1dUMyamZ2NURnS3hBUT09Cg==",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S051NmxtTWw5TEFFdWZRZEkxL2xBb2kzZmNQOGFpcFRORGMxSkhSL3FoTjA1bEUyNjhjeHFwZ2pTZFB3d3ovRlVuMDk0amRCeXNSTUpPdVI1SStQaUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNwpJS0Q3S1FEaFhjNVJENVhZb2FJRVlkTHcvajMzTWtaUkpNTy9Jd0N6b01MdFVneHQxcGs5am1waDVBTWZCODZxR0NkYzRzRmhMNmZicjhpZ3RIUzNBUT09Cg==",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0QrOFl4K3hzSm1CSkJFbkpZZ2hTOVFEd3VlZmlwYzlRcTJ3Uy9JbUJVSSt5WUFWZ2NqNXhSaFRNM3RoQVZmWEppdU5TQTBPalVxd3U1V3lMU0VMbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3OTY3CWZpbGU6UG9sYXJfMC4yLjE2X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE2CmNXUjJWL2IxU0hGTWw4UjhhTFVYeE41WjZtM24xSFRuTWVxbkV1VzY2N0I4VUM4NjJIOUtld09RZFNoTlZSei9CNTBZSkp2SjQ1cFlUTzh0N0toNkJnPT0K",
-      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0Q1NTgwV3laeng4QjAyNS9CVU4xdzc5ZXV6RGg3aVBsLzZZVzhISWpNbGNNNTNTZnRCc3crV0NQOHFNZ1lISWYyL3pyaWQwcFhTUzgwRzJPeXR0V0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE3CnFOSEx4aVRraC8rbVl5MVozMm5rYXlOYWt1Y0xrbWJnallxWEJWbk9HQmc1a1VQcGJtbjBZZXM1cHdWNTlseVhGekt6ZDZIVHQxRk1FcmRvZFEyZ0RBPT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.AppImage"
+    },
+    "linux-x86_64-liviano": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09qUzZxaGQ0cVl3NzNxQkJ3aFlKNmhuNFlZdEUybWpnTUxYZEdXaEV6R1ZUNXVQQ1FkUG9DRFlHNnZTMHZYdHJRcW9iNnc2T0tpLzNPSEhiZ2o4UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgzCWZpbGU6UG9sYXJfMC4yLjE3X2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjE3CnBvRXFIZFRuaHFOaVlvZlpCT1NYbWltakpLcE5STnFwK1FWRzJ0eTNQeis2U3FqcU9XbTFVM002aTlmZlFFRjhrZS9VTTV0MGhDYzJkYWhCUEtNbkNnPT0K",
+      "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_liviano_amd64.deb"
     }
   },
   "polar": {
     "downloads": {
       "linux-x86_64-deb": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.deb",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.deb",
         "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16560994
+        "size": 16608510
       },
       "linux-x86_64-appimage": {
-        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_amd64.AppImage",
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_amd64.AppImage",
         "label": "Otro Linux (AppImage)",
-        "size": 15718904
+        "size": 15743480
+      },
+      "linux-x86_64-liviano": {
+        "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_liviano_amd64.deb",
+        "label": "PC vieja, solo para entrar a ella (.deb)",
+        "size": 6781956
       }
     },
     "systems": {
       "android": {
-        "version": "0.2.16",
-        "notes": "Entrás a tu televisor con Android sin que nadie toque nada allá, los archivos quedan solo donde los soltás y Polar conecta en redes donde antes no podía.\n\nPara todos\n\n• Entrá directo a tu Android TV o Google TV. Lo preparás una sola vez con el control remoto. Después ponés el ID y la contraseña y ya lo estás manejando, también después de reiniciarlo. Hace falta la 0.2.16 en el televisor.\n• También a tu celular Android, si lo necesitás. Está en Ajustes, en \"Entrada directa\". Si no lo activás, todo sigue como siempre.\n• Los archivos quedan donde los soltás. El aviso te dice en qué carpeta está, y ya no se guarda otra copia aparte.\n• \"Terminar\" corta al primer clic. Con la ventanita achicada, a veces el clic caía en otro botón.\n• Conecta en más redes. En algunas VPN y conexiones de celular Polar no llegaba a conectar, o los archivos no terminaban de pasar.\n• En Linux, si se corta una copia no queda un archivo por la mitad ni se pierde el que ya tenías. Y si algo no se pudo leer, te dice qué faltó.\n\nPara técnicos y administradores\n\n• Si Documentos o Descargas están en un servidor que no contesta, la sesión anda igual: esa carpeta dice \"No contesta\" y las demás se abren como siempre.\n• En el televisor y en el celular siempre se ve quién está conectado, y se puede cortar desde ahí.\n• De un televisor a otro, tu control remoto hace lo mismo que el de allá.",
-        "pub_date": "2026-12-29T21:02:50Z",
+        "version": "0.2.17",
+        "notes": "Entrás con Polar a una PC vieja con Linux, aunque tenga poca memoria y un sistema de hace años.\n\nPara todos\n\n• Polar para una PC vieja con Linux. Una descarga chica, desde Debian 11, solo para entrar a esa PC: sin ventana y sin ocupar casi memoria. La preparás una vez, con un comando que te va preguntando, y después entrás con el ID y tu contraseña, también después de un corte de luz si la PC inicia sesión sola.\n• Se ve quién entra. Esa PC muestra un aviso cuando alguien se conecta y cuando se va.\n• La contraseña, enseguida. Si a un equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.",
+        "pub_date": "2026-12-30T16:24:38Z",
         "downloads": {
           "android-apk": {
-            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.16/Polar_0.2.16_android.apk",
+            "url": "https://github.com/agustinbracamonte/polar-releases/releases/download/v0.2.17/Polar_0.2.17_android.apk",
             "label": "Descargar para Android (.apk)",
             "size": 22522340
           }
