@@ -1,51 +1,51 @@
 {
-  "version": "0.2.19",
-  "notes": "Tus contraseñas guardadas, a la vista, y se nota cuándo un equipo está en tu misma red. Vuelve a salir para Windows, Linux y Android.\n\nPara todos\n\n• Tus contraseñas, a la vista. En Ajustes → Contraseñas están las que guardaste de otros equipos, con la última vez que usaste cada una, y la que le pusiste a este. Se pueden ver, copiar y olvidar. Antes de mostrarte una, Polar te pide la huella, el rostro o el PIN, si los usás.\n• Quien entra a ayudarte no las ve. Con alguien conectado a tu equipo no se muestra ni se copia ninguna.\n• Se ve por dónde va la conexión. Arriba, al lado de los milisegundos: \"Por tu red\" si los dos equipos están en la misma red, \"Directo por internet\" si no, y \"Por Polar\" cuando no hubo un camino directo. Si cambia en medio de la sesión, cambia ahí también.\n• Recientes te dice quién está al lado. Un equipo guardado que está en tu misma red dice \"En tu red\" en su tarjeta.\n• La contraseña, también sin internet. Desde \"En tu red\", si a ese equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.\n• En Linux, \"Buscar ahora\" dice la verdad. Cuando salía una versión solo para Windows, Polar decía que no había podido buscar y te mandaba a revisar internet. Ahora dice que estás al día y, si hay una más nueva para tu sistema, te la ofrece.\n\nEn Linux y Android, además\n\n• Llega lo que Windows ya tenía desde la 0.2.18: mantené apretado un equipo guardado, o hacele clic derecho, y tenés todo a mano. En Linux también se puede dejar un acceso directo en el escritorio.\n\nEn una PC vieja con Linux (Polar liviano)\n\n• La estrella de Polar en la barra, al lado del reloj. De un vistazo sabés si está en línea, si hay alguien conectado o si se quedó sin conexión. Tocala para ver el ID y quién está, y para cortar la conexión.\n• Aparece en \"En tu red\". Desde otra PC de la misma casa u oficina la ves en la lista y entrás con su contraseña, también si se corta internet. Para que no aparezca: polar-agent lan off.\n• Actualizala instalando el paquete nuevo encima. No hay que volver a configurar nada.",
-  "pub_date": "2026-12-31T04:45:30Z",
+  "version": "0.2.20",
+  "notes": "Los equipos de tu red se ven con su foto, y Polar comprueba que sean ellos. Sale para Windows, Linux y Android.\n\nEn la computadora\n\n• Los equipos de \"En tu red\", con su foto. Se ven igual que en Recientes: la foto de la última vez que entraste, el punto verde y el nombre. Tocás la tarjeta y te conectás. En los que ya tenés guardados, el clic derecho abre el mismo menú.\n• Y es de verdad ese equipo. Cualquiera puede aparecer en una red diciendo que es otro. Polar pone la foto, tu nombre y \"Tuyo\" solo si es el equipo al que ya entraste, y sin internet no se conecta a uno que se hace pasar por él.\n\nEn Linux, además\n\n• Recientes y Favoritos también muestran la foto de la última vez que entraste a cada equipo. Hasta ahora quedaba el ícono.\n\nEn una PC vieja con Linux (Polar liviano)\n\n• El ícono de Polar en la barra, el mismo de la app. Solo: está en línea. Con un punto verde: hay alguien conectado. En gris: se quedó sin conexión.\n• Si falta reiniciar, te lo dice. Después de instalar una versión nueva con alguien conectado, polar-agent status avisa que empieza al reiniciar el equipo.\n• En un escritorio sin barra ni avisos, el ícono ya no gasta procesador de más.\n\nEn Android\n\n• Nada nuevo a la vista: sale para que todos tus equipos tengan la misma versión.",
+  "pub_date": "2026-12-31T16:01:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S01NNHlpLzVVR2xBVnY3NU5iMXM4YzNEdWhERFVFb3prcWZ0YkVOd1lrUm1iNE85c2J0OG42QjJ2Qm1QYzdlelFTd0xoT2NzNG55eCtOd1JDV2VDZUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMzI5CWZpbGU6UG9sYXJfMC4yLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTkKU05KWkNFd0FYUFlnM21LYWlGeEpGQnVucE1aTW1OZSs0UFVEOHNGbG1kdHZHcTJTblYxclhBRTAxdDFOeVNlK3orUnUvTUFteVhwMHZNbDhUTWMwRFE9PQo=",
-      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09qdkErM042Z2VtcGwvTkJibmQrSEhNRDV4UmcrY0doN01nOUw0UGZ5ZkQvcmVGVWkzVWk5aXhpeDhjOTRFUW0yTDVJMm5xampjRENzbDVlcnVsTFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyOTA4CWZpbGU6UG9sYXJfMC4yLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjAKQnNNcTV3UU15V202Y015a1VEQ1RnWU9SamhpNU1UZUs4VnJucjh1WWRHZWtIV0pSQVVYUGFVRFB0Nk1IdjhWbzV2d3hTK3VEcXVUOEQ5UmdNajdYRFE9PQo=",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0paaDRCa0ZHcmdJLzVwdjVmOVFobGt3cnQ0Rk9tZkpyZFFyNkIwZm9iUkkyWTZRei8zS3l5YnpQUU9STHpLSVI3RHdCTDNWcklMUjFzVi85NGU2dEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDkwCWZpbGU6UG9sYXJfMC4yLjE5X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xOQpyV0wzL3BJTlFjclFpQ2NyRFpPWUNXYVhjMVVGMEZLZVk1ZkE1SW14VGxzMzhMUWJkUXpxUEsxVVI5MlZHc0lEelBOUWRvVTgwcmVlMHJLQ2t2M2tDZz09Cg==",
-      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S01pSEtJdm1WRmRDcmd3dE92VmZzZ1lBRjQ3cGlHZW1xU1l4V0d2NkMvK3o1UEplVTVvT0QvU2pFc2ZPMU5xeGFuTGNPL1diY1BBS3ZVaDZyemFrTmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyNTEzCWZpbGU6UG9sYXJfMC4yLjIwX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4yMApPNUJKbGI5UW5RRE1ZcDdNUnZxR29HTE9KYTR0OHFpVC9Cd0FWbVd5ZStkSExLODBRR0JwYkI4OTlQM3U4YWpvM1FzTUs0MHFwRkk3WXlBTnMzeFdDdz09Cg==",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0VqWVZEZHZwS3p1cTFwN0YzenNOSG5oRUg1a3FnOCtldDRqL0xvcjFmVVJsMmViY2RkQXpsVHloczNmZ2V2ZnZOUmZ0ZlpMMUhHZkRlLzlxYU13bkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDkwCWZpbGU6UG9sYXJfMC4yLjE5X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE5ClZaL0oxSUd1Z1JoQzNZWnpQdTNtc1N5RmlFY3B1SGNqcW5GMXIvQkJOSlcxRlNWUy9MQjNGd0ZmclBqRkVhU2ppOUJTS3oydFdoUFd5UXdXRE5sdkRRPT0K",
-      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0xCQkZTdms5OXkwY0RLcEpQY0FodkNNMWhtVjdHdTBId0tRenl1MTFKcWZab1VmRWU5YXFJRGYxTHpJcjI0NXFKb0d1TFZiaXU4a0RsOUpPWnh1bWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyNTEzCWZpbGU6UG9sYXJfMC4yLjIwX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjIwCkpuT2Fod3M4NTVwR3M3eHp4aStCQjhDNmM5NS9FdEdFaDZSYUpyMlg1c0xtNG45bWxsWFZRbXpmem5YbytYaEpJb3JJcHdtaFFDWXBtQ3F0ZStLdkRRPT0K",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_amd64.AppImage"
     },
     "linux-x86_64-liviano": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FqM09XbGp2ekRJOEY4SUhRNjNIdlFmbEFMZ0o4bmFUODIrZFE0QWF1QVdpZVZ0aXFrQ0p1SklMbEtqajd5aHpGOFhhY2YrUUxsQUVwRjhVaW9Mend3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDkxCWZpbGU6UG9sYXJfMC4yLjE5X2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjE5ClF5TkZjZGVwc1FpaGRZbWdvNkhUb3JKenZvRW1TOXk1Vi9CTjBINkdUdlM3L21NcEJ3MGVvS3U5RVFIRkhXN1dPUFJqc1VqMmVZTnNISnFSR3E3d0N3PT0K",
-      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_liviano_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0JqdGZ3RjF3dU1vd2U0d2FBUm1Vd0ovWGZ0SUlZY3lXajRBMGprM3VhSFFmN1dvZnF6eVljUC9Zb0lSSTR6ejJMdGRnczJvZGtEYnVJd2JkVlhnd1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyNTE0CWZpbGU6UG9sYXJfMC4yLjIwX2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjIwCmdZRXdPMExGVCtEYlNIWjQxeThmcDh0UzZLVzJNQWlCV21DeDdXbENodWV4RkNZUVFsVXpkTEwyTElKdVYrMFZhRVNEMUpBdjhONHlBcndDRjBnWkFnPT0K",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_liviano_amd64.deb"
     }
   },
   "polar": {
     "downloads": {
       "linux-x86_64-deb": {
-        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.deb",
+        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_amd64.deb",
         "label": "Ubuntu, Debian o Mint (.deb)",
-        "size": 16879116
+        "size": 16886578
       },
       "linux-x86_64-appimage": {
-        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.AppImage",
+        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_amd64.AppImage",
         "label": "Otro Linux (AppImage)",
         "size": 15976952
       },
       "linux-x86_64-liviano": {
-        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_liviano_amd64.deb",
+        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_liviano_amd64.deb",
         "label": "PC vieja, solo para entrar a ella (.deb)",
-        "size": 7010160
+        "size": 7027188
       }
     },
     "systems": {
       "android": {
-        "version": "0.2.19",
-        "notes": "Tus contraseñas guardadas, a la vista, y se nota cuándo un equipo está en tu misma red. Vuelve a salir para Windows, Linux y Android.\n\nPara todos\n\n• Tus contraseñas, a la vista. En Ajustes → Contraseñas están las que guardaste de otros equipos, con la última vez que usaste cada una, y la que le pusiste a este. Se pueden ver, copiar y olvidar. Antes de mostrarte una, Polar te pide la huella, el rostro o el PIN, si los usás.\n• Quien entra a ayudarte no las ve. Con alguien conectado a tu equipo no se muestra ni se copia ninguna.\n• Se ve por dónde va la conexión. Arriba, al lado de los milisegundos: \"Por tu red\" si los dos equipos están en la misma red, \"Directo por internet\" si no, y \"Por Polar\" cuando no hubo un camino directo. Si cambia en medio de la sesión, cambia ahí también.\n• Recientes te dice quién está al lado. Un equipo guardado que está en tu misma red dice \"En tu red\" en su tarjeta.\n• La contraseña, también sin internet. Desde \"En tu red\", si a ese equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.\n• En Linux, \"Buscar ahora\" dice la verdad. Cuando salía una versión solo para Windows, Polar decía que no había podido buscar y te mandaba a revisar internet. Ahora dice que estás al día y, si hay una más nueva para tu sistema, te la ofrece.\n\nEn Linux y Android, además\n\n• Llega lo que Windows ya tenía desde la 0.2.18: mantené apretado un equipo guardado, o hacele clic derecho, y tenés todo a mano. En Linux también se puede dejar un acceso directo en el escritorio.\n\nEn una PC vieja con Linux (Polar liviano)\n\n• La estrella de Polar en la barra, al lado del reloj. De un vistazo sabés si está en línea, si hay alguien conectado o si se quedó sin conexión. Tocala para ver el ID y quién está, y para cortar la conexión.\n• Aparece en \"En tu red\". Desde otra PC de la misma casa u oficina la ves en la lista y entrás con su contraseña, también si se corta internet. Para que no aparezca: polar-agent lan off.\n• Actualizala instalando el paquete nuevo encima. No hay que volver a configurar nada.",
-        "pub_date": "2026-12-31T04:45:30Z",
+        "version": "0.2.20",
+        "notes": "Los equipos de tu red se ven con su foto, y Polar comprueba que sean ellos. Sale para Windows, Linux y Android.\n\nEn la computadora\n\n• Los equipos de \"En tu red\", con su foto. Se ven igual que en Recientes: la foto de la última vez que entraste, el punto verde y el nombre. Tocás la tarjeta y te conectás. En los que ya tenés guardados, el clic derecho abre el mismo menú.\n• Y es de verdad ese equipo. Cualquiera puede aparecer en una red diciendo que es otro. Polar pone la foto, tu nombre y \"Tuyo\" solo si es el equipo al que ya entraste, y sin internet no se conecta a uno que se hace pasar por él.\n\nEn Linux, además\n\n• Recientes y Favoritos también muestran la foto de la última vez que entraste a cada equipo. Hasta ahora quedaba el ícono.\n\nEn una PC vieja con Linux (Polar liviano)\n\n• El ícono de Polar en la barra, el mismo de la app. Solo: está en línea. Con un punto verde: hay alguien conectado. En gris: se quedó sin conexión.\n• Si falta reiniciar, te lo dice. Después de instalar una versión nueva con alguien conectado, polar-agent status avisa que empieza al reiniciar el equipo.\n• En un escritorio sin barra ni avisos, el ícono ya no gasta procesador de más.\n\nEn Android\n\n• Nada nuevo a la vista: sale para que todos tus equipos tengan la misma versión.",
+        "pub_date": "2026-12-31T16:01:50Z",
         "downloads": {
           "android-apk": {
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_android.apk",
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.20_android.apk",
             "label": "Descargar para Android (.apk)",
             "size": 22628836
           }
