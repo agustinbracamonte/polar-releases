@@ -1,60 +1,53 @@
 {
-  "version": "0.2.18",
-  "notes": "Clic derecho en un equipo y tenés todo a mano: también un acceso directo en el escritorio que entra derecho.\n\nPara todos\n\n• Clic derecho en cada equipo. En Recientes y Favoritos: conectar, copiar su ID, cambiarle el nombre, guardarlo en Favoritos o quitarlo de la lista. Y si está apagado y en tu red, despertarlo.\n• Acceso directo en el escritorio. Doble clic y vas derecho a ese equipo, aunque Polar esté cerrado. Solo sirven los que creaste vos: con cualquier otro, Polar pregunta antes.\n• Olvidar una contraseña guardada, sin tener que conectarte.\n• Recientes, más prolijo. Los equipos que todavía no tienen foto se ven igual de bien que los demás.\n• Las actualizaciones bajan de Polar. En algunas conexiones no llegaban nunca.\n\nPara técnicos y administradores\n\n• Entrá a la web y al panel con la huella, el rostro, el PIN o Proton Pass, sin el código de 6 dígitos. Se agrega en Ajustes → Llaves; la contraseña y el código siguen andando.\n• En la web, Equipos muestra quién está en línea, igual que la app.",
-  "pub_date": "2026-12-30T22:42:35Z",
+  "version": "0.2.19",
+  "notes": "Tus contraseñas guardadas, a la vista, y se nota cuándo un equipo está en tu misma red. Vuelve a salir para Windows, Linux y Android.\n\nPara todos\n\n• Tus contraseñas, a la vista. En Ajustes → Contraseñas están las que guardaste de otros equipos, con la última vez que usaste cada una, y la que le pusiste a este. Se pueden ver, copiar y olvidar. Antes de mostrarte una, Polar te pide la huella, el rostro o el PIN, si los usás.\n• Quien entra a ayudarte no las ve. Con alguien conectado a tu equipo no se muestra ni se copia ninguna.\n• Se ve por dónde va la conexión. Arriba, al lado de los milisegundos: \"Por tu red\" si los dos equipos están en la misma red, \"Directo por internet\" si no, y \"Por Polar\" cuando no hubo un camino directo. Si cambia en medio de la sesión, cambia ahí también.\n• Recientes te dice quién está al lado. Un equipo guardado que está en tu misma red dice \"En tu red\" en su tarjeta.\n• La contraseña, también sin internet. Desde \"En tu red\", si a ese equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.\n• En Linux, \"Buscar ahora\" dice la verdad. Cuando salía una versión solo para Windows, Polar decía que no había podido buscar y te mandaba a revisar internet. Ahora dice que estás al día y, si hay una más nueva para tu sistema, te la ofrece.\n\nEn Linux y Android, además\n\n• Llega lo que Windows ya tenía desde la 0.2.18: mantené apretado un equipo guardado, o hacele clic derecho, y tenés todo a mano. En Linux también se puede dejar un acceso directo en el escritorio.\n\nEn una PC vieja con Linux (Polar liviano)\n\n• La estrella de Polar en la barra, al lado del reloj. De un vistazo sabés si está en línea, si hay alguien conectado o si se quedó sin conexión. Tocala para ver el ID y quién está, y para cortar la conexión.\n• Aparece en \"En tu red\". Desde otra PC de la misma casa u oficina la ves en la lista y entrás con su contraseña, también si se corta internet. Para que no aparezca: polar-agent lan off.\n• Actualizala instalando el paquete nuevo encima. No hay que volver a configurar nada.",
+  "pub_date": "2026-12-31T04:45:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09ETFNMOVRMR0tvd1A5R3JLSStXZkdkN2tOeXVldnd6NytJT1lQclgxQXowWGVWa3V4ek43bFlNVjFXemxtcGdpZ21SbmRnd25PZE1JZ1o0eGtrQkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwNTUzCWZpbGU6UG9sYXJfMC4yLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTgKQWJlcWpuczVSZERWM2FNTnU1MGYzelltWEk0Mk9YWGhQUE9tK1paUWRoeWJBeWxJRzNtRWh2bFplY3kxQ3o0L1BGeDdack9nalVZZVM1U2NQUHNBQnc9PQo=",
-      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S01NNHlpLzVVR2xBVnY3NU5iMXM4YzNEdWhERFVFb3prcWZ0YkVOd1lrUm1iNE85c2J0OG42QjJ2Qm1QYzdlelFTd0xoT2NzNG55eCtOd1JDV2VDZUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMzI5CWZpbGU6UG9sYXJfMC4yLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTkKU05KWkNFd0FYUFlnM21LYWlGeEpGQnVucE1aTW1OZSs0UFVEOHNGbG1kdHZHcTJTblYxclhBRTAxdDFOeVNlK3orUnUvTUFteVhwMHZNbDhUTWMwRFE9PQo=",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_x64-setup.exe"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0paaDRCa0ZHcmdJLzVwdjVmOVFobGt3cnQ0Rk9tZkpyZFFyNkIwZm9iUkkyWTZRei8zS3l5YnpQUU9STHpLSVI3RHdCTDNWcklMUjFzVi85NGU2dEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDkwCWZpbGU6UG9sYXJfMC4yLjE5X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xOQpyV0wzL3BJTlFjclFpQ2NyRFpPWUNXYVhjMVVGMEZLZVk1ZkE1SW14VGxzMzhMUWJkUXpxUEsxVVI5MlZHc0lEelBOUWRvVTgwcmVlMHJLQ2t2M2tDZz09Cg==",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.deb"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0VqWVZEZHZwS3p1cTFwN0YzenNOSG5oRUg1a3FnOCtldDRqL0xvcjFmVVJsMmViY2RkQXpsVHloczNmZ2V2ZnZOUmZ0ZlpMMUhHZkRlLzlxYU13bkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDkwCWZpbGU6UG9sYXJfMC4yLjE5X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE5ClZaL0oxSUd1Z1JoQzNZWnpQdTNtc1N5RmlFY3B1SGNqcW5GMXIvQkJOSlcxRlNWUy9MQjNGd0ZmclBqRkVhU2ppOUJTS3oydFdoUFd5UXdXRE5sdkRRPT0K",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.AppImage"
+    },
+    "linux-x86_64-liviano": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0FqM09XbGp2ekRJOEY4SUhRNjNIdlFmbEFMZ0o4bmFUODIrZFE0QWF1QVdpZVZ0aXFrQ0p1SklMbEtqajd5aHpGOFhhY2YrUUxsQUVwRjhVaW9Mend3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDkxCWZpbGU6UG9sYXJfMC4yLjE5X2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjE5ClF5TkZjZGVwc1FpaGRZbWdvNkhUb3JKenZvRW1TOXk1Vi9CTjBINkdUdlM3L21NcEJ3MGVvS3U5RVFIRkhXN1dPUFJqc1VqMmVZTnNISnFSR3E3d0N3PT0K",
+      "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_liviano_amd64.deb"
     }
   },
   "polar": {
+    "downloads": {
+      "linux-x86_64-deb": {
+        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.deb",
+        "label": "Ubuntu, Debian o Mint (.deb)",
+        "size": 16879116
+      },
+      "linux-x86_64-appimage": {
+        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_amd64.AppImage",
+        "label": "Otro Linux (AppImage)",
+        "size": 15976952
+      },
+      "linux-x86_64-liviano": {
+        "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_liviano_amd64.deb",
+        "label": "PC vieja, solo para entrar a ella (.deb)",
+        "size": 7010160
+      }
+    },
     "systems": {
       "android": {
-        "version": "0.2.17",
-        "notes": "Entrás con Polar a una PC vieja con Linux, aunque tenga poca memoria y un sistema de hace años.\n\nPara todos\n\n• Polar para una PC vieja con Linux. Una descarga chica, desde Debian 11, solo para entrar a esa PC: sin ventana y sin ocupar casi memoria. La preparás una vez, con un comando que te va preguntando, y después entrás con el ID y tu contraseña, también después de un corte de luz si la PC inicia sesión sola.\n• Se ve quién entra. Esa PC muestra un aviso cuando alguien se conecta y cuando se va.\n• La contraseña, enseguida. Si a un equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.",
-        "pub_date": "2026-12-30T16:24:38Z",
+        "version": "0.2.19",
+        "notes": "Tus contraseñas guardadas, a la vista, y se nota cuándo un equipo está en tu misma red. Vuelve a salir para Windows, Linux y Android.\n\nPara todos\n\n• Tus contraseñas, a la vista. En Ajustes → Contraseñas están las que guardaste de otros equipos, con la última vez que usaste cada una, y la que le pusiste a este. Se pueden ver, copiar y olvidar. Antes de mostrarte una, Polar te pide la huella, el rostro o el PIN, si los usás.\n• Quien entra a ayudarte no las ve. Con alguien conectado a tu equipo no se muestra ni se copia ninguna.\n• Se ve por dónde va la conexión. Arriba, al lado de los milisegundos: \"Por tu red\" si los dos equipos están en la misma red, \"Directo por internet\" si no, y \"Por Polar\" cuando no hubo un camino directo. Si cambia en medio de la sesión, cambia ahí también.\n• Recientes te dice quién está al lado. Un equipo guardado que está en tu misma red dice \"En tu red\" en su tarjeta.\n• La contraseña, también sin internet. Desde \"En tu red\", si a ese equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.\n• En Linux, \"Buscar ahora\" dice la verdad. Cuando salía una versión solo para Windows, Polar decía que no había podido buscar y te mandaba a revisar internet. Ahora dice que estás al día y, si hay una más nueva para tu sistema, te la ofrece.\n\nEn Linux y Android, además\n\n• Llega lo que Windows ya tenía desde la 0.2.18: mantené apretado un equipo guardado, o hacele clic derecho, y tenés todo a mano. En Linux también se puede dejar un acceso directo en el escritorio.\n\nEn una PC vieja con Linux (Polar liviano)\n\n• La estrella de Polar en la barra, al lado del reloj. De un vistazo sabés si está en línea, si hay alguien conectado o si se quedó sin conexión. Tocala para ver el ID y quién está, y para cortar la conexión.\n• Aparece en \"En tu red\". Desde otra PC de la misma casa u oficina la ves en la lista y entrás con su contraseña, también si se corta internet. Para que no aparezca: polar-agent lan off.\n• Actualizala instalando el paquete nuevo encima. No hay que volver a configurar nada.",
+        "pub_date": "2026-12-31T04:45:30Z",
         "downloads": {
           "android-apk": {
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_android.apk",
+            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.19_android.apk",
             "label": "Descargar para Android (.apk)",
-            "size": 22522340
-          }
-        }
-      },
-      "linux": {
-        "version": "0.2.17",
-        "notes": "Entrás con Polar a una PC vieja con Linux, aunque tenga poca memoria y un sistema de hace años.\n\nPara todos\n\n• Polar para una PC vieja con Linux. Una descarga chica, desde Debian 11, solo para entrar a esa PC: sin ventana y sin ocupar casi memoria. La preparás una vez, con un comando que te va preguntando, y después entrás con el ID y tu contraseña, también después de un corte de luz si la PC inicia sesión sola.\n• Se ve quién entra. Esa PC muestra un aviso cuando alguien se conecta y cuando se va.\n• La contraseña, enseguida. Si a un equipo se entra solo con contraseña, Polar te la pide apenas tocás Conectar.",
-        "pub_date": "2026-12-30T16:24:38Z",
-        "platforms": {
-          "linux-x86_64-deb": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S051NmxtTWw5TEFFdWZRZEkxL2xBb2kzZmNQOGFpcFRORGMxSkhSL3FoTjA1bEUyNjhjeHFwZ2pTZFB3d3ovRlVuMDk0amRCeXNSTUpPdVI1SStQaUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMi4xNwpJS0Q3S1FEaFhjNVJENVhZb2FJRVlkTHcvajMzTWtaUkpNTy9Jd0N6b01MdFVneHQxcGs5am1waDVBTWZCODZxR0NkYzRzRmhMNmZicjhpZ3RIUzNBUT09Cg==",
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.deb"
-          },
-          "linux-x86_64-appimage": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S0Q1NTgwV3laeng4QjAyNS9CVU4xdzc5ZXV6RGg3aVBsLzZZVzhISWpNbGNNNTNTZnRCc3crV0NQOHFNZ1lISWYyL3pyaWQwcFhTUzgwRzJPeXR0V0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgyCWZpbGU6UG9sYXJfMC4yLjE3X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjE3CnFOSEx4aVRraC8rbVl5MVozMm5rYXlOYWt1Y0xrbWJnallxWEJWbk9HQmc1a1VQcGJtbjBZZXM1cHdWNTlseVhGekt6ZDZIVHQxRk1FcmRvZFEyZ0RBPT0K",
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.AppImage"
-          },
-          "linux-x86_64-liviano": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMExDN3kyS3k2S09qUzZxaGQ0cVl3NzNxQkJ3aFlKNmhuNFlZdEUybWpnTUxYZEdXaEV6R1ZUNXVQQ1FkUG9DRFlHNnZTMHZYdHJRcW9iNnc2T0tpLzNPSEhiZ2o4UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDgzCWZpbGU6UG9sYXJfMC4yLjE3X2xpdmlhbm9fYW1kNjQuZGViCXZlcnNpb246MC4yLjE3CnBvRXFIZFRuaHFOaVlvZlpCT1NYbWltakpLcE5STnFwK1FWRzJ0eTNQeis2U3FqcU9XbTFVM002aTlmZlFFRjhrZS9VTTV0MGhDYzJkYWhCUEtNbkNnPT0K",
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_liviano_amd64.deb"
-          }
-        },
-        "downloads": {
-          "linux-x86_64-deb": {
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.deb",
-            "label": "Ubuntu, Debian o Mint (.deb)",
-            "size": 16608510
-          },
-          "linux-x86_64-appimage": {
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_amd64.AppImage",
-            "label": "Otro Linux (AppImage)",
-            "size": 15743480
-          },
-          "linux-x86_64-liviano": {
-            "url": "https://polar.montfort.com.ar/updates/Polar_0.2.17_liviano_amd64.deb",
-            "label": "PC vieja, solo para entrar a ella (.deb)",
-            "size": 6781956
+            "size": 22628836
           }
         }
       }
